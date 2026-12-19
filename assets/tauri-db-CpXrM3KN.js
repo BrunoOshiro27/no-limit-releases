@@ -1,0 +1,1 @@
+import{a as e,n as t,t as n}from"./index-CTsIN224.js";async function r(){let r=await e(`user_db_path`),i=await t.load(n(r));return{persistent:!0,select:(e,t=[])=>i.select(e,[...t]),execute:async(e,t=[])=>{await i.execute(e,[...t])}}}export{r as openTauriUserDb};
